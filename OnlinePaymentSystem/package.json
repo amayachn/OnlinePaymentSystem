@@ -1,0 +1,9 @@
+{
+  "name": "online-payment-system",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/app.js"
+  }
+}
